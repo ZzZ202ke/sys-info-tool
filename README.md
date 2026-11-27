@@ -1,7 +1,7 @@
 # sys-info-tool
 
 Console utility that collects hardware info: CPU, RAM, disks, GPU and network.
-Tested on Windows 10 and Ubuntu; haven't run it on macOS.
+Works on Windows and Linux.
 
 ![sys-info-tool](screenshot.png)
 
